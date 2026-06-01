@@ -1,45 +1,45 @@
 # 🔧 DevTools
 
-Günlük geliştirme işlerini kolaylaştıran yararlı script ve araç koleksiyonu.
+A collection of useful scripts and tools for everyday development.
 
-## 📦 Araçlar
+## 📦 Tools
 
 ### 🔄 quick-git.sh
-Hızlı git işlemleri için tek satırlık komutlar.
+Quick git operations with single commands.
 
 ```bash
-# Tüm değişiklikleri commit et
-./scripts/quick-git.sh save "mesaj"
+# Save all changes
+./scripts/quick-git.sh save "message"
 
-# Son commit'i geri al
+# Undo last commit
 ./scripts/quick-git.sh undo
 
-# Branch oluştur ve geç
+# Create and switch branch
 ./scripts/quick-git.sh branch FeatureName
 ```
 
 ### 📁 project-init.sh
-Yeni proje için dizin yapısı oluşturur.
+Create project directory structures.
 
 ```bash
-# React projesi oluştur
+# Create React project
 ./scripts/project-init.sh react my-app
 
-# Node.js API oluştur
+# Create Node.js API
 ./scripts/project-init.sh nodejs my-api
 
-# Python projesi oluştur
+# Create Python project
 ./scripts/project-init.sh python my-script
 ```
 
 ### 🔍 find-large.sh
-Büyük dosyaları bulur (disk temizliği için).
+Find large files on disk.
 
 ```bash
-./scripts/find-large.sh /path/to/dir 100  # 100MB'den büyük dosyaları bul
+./scripts/find-large.sh /path/to/dir 100  # Find files larger than 100MB
 ```
 
-## 🛠️ Kurulum
+## 🛠️ Installation
 
 ```bash
 git clone https://github.com/BoraAITA/devtools.git
@@ -47,6 +47,6 @@ cd devtools
 chmod +x scripts/*.sh
 ```
 
-## 📄 Lisans
+## 📄 License
 
 MIT License

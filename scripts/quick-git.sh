@@ -1,39 +1,39 @@
 #!/bin/bash
-# quick-git.sh - Hızlı git işlemleri
+# quick-git.sh - Quick git operations
 
 case "$1" in
   save)
     if [ -z "$2" ]; then
-      echo "❌ Mesaj gerekli: ./quick-git.sh save 'mesaj'"
+      echo "❌ Message required: ./quick-git.sh save 'message'"
       exit 1
     fi
     git add -A
     git commit -m "$2"
     git push
-    echo "✅ Değişiklikler kaydedildi ve push edildi"
+    echo "✅ Changes saved and pushed"
     ;;
   undo)
     git reset --soft HEAD~1
-    echo "✅ Son commit geri alındı (değişiklikler korundu)"
+    echo "✅ Last commit undone (changes preserved)"
     ;;
   branch)
     if [ -z "$2" ]; then
-      echo "❌ Branch adı gerekli: ./quick-git.sh branch FeatureName"
+      echo "❌ Branch name required: ./quick-git.sh branch FeatureName"
       exit 1
     fi
     git checkout -b "$2"
-    echo "✅ '$2' branch oluşturuldu ve geçildi"
+    echo "✅ Branch '$2' created and switched"
     ;;
   status)
     git status --short
     ;;
   *)
-    echo "🔧 Quick Git - Hızlı Git İşlemleri"
+    echo "🔧 Quick Git - Fast Git Operations"
     echo ""
-    echo "Kullanım:"
-    echo "  ./quick-git.sh save 'mesaj'  - Kaydet ve push et"
-    echo "  ./quick-git.sh undo          - Son commit'i geri al"
-    echo "  ./quick-git.sh branch <ad>   - Branch oluştur"
-    echo "  ./quick-git.sh status        - Durum göster"
+    echo "Usage:"
+    echo "  ./quick-git.sh save 'message'  - Save and push"
+    echo "  ./quick-git.sh undo            - Undo last commit"
+    echo "  ./quick-git.sh branch <name>   - Create branch"
+    echo "  ./quick-git.sh status          - Show status"
     ;;
 esac
